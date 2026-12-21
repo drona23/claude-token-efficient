@@ -112,6 +112,10 @@ The v8 config uses 2 files (7 lines total). The biggest win comes from WebSocket
 
 This repo keeps the root `CLAUDE.md` to a small set of high-impact rules to minimize recurring input overhead.
 
+### Independent code-review benchmark (ComputingForGeeks)
+
+[ComputingForGeeks](https://computingforgeeks.com/reduce-claude-code-token-usage-tools/) reported **40% fewer total tokens** with `claude-token-efficient` on one code-review task: **171,657 tokens** versus **284,473** for unmodified Claude Code. The April 2026 test used Sonnet 4.5 and Claude Code 2.1.116 on the `ky` TypeScript repository. This is one measured result, not an estimate of savings across tasks.
+
 ### At Scale
 
 | Usage | Tokens Saved/Day | Monthly Savings (Sonnet) |
